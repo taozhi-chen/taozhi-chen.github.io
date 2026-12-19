@@ -61,6 +61,11 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
+.news-archive[open] .news-show,
+.news-archive:not([open]) .news-hide {
+    display: none;
+}
+
 .cover-image {
     width: 180px;
     max-height: 120px;
