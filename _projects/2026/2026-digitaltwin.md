@@ -3,7 +3,7 @@ title: "Fretroom - A Guitar Teacher’s Digital Twin"
 date: 2026-12-01
 display_date: "Dec 2026"
 selected: true
-role: "Research Project"
+role: "Entrepreneurship Course Project"
 organization: 'Applied Entrepreneurship in CS, Emory University'
 description: >-
   Fretroom was developed for Emory University’s Applied Entrepreneurship in CS course.
